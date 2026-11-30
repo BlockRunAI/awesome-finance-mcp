@@ -46,6 +46,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 
 | Name | Description | Pricing | Stars |
 |------|-------------|---------|-------|
+| [Clarifo](https://github.com/clarifo-com/clarifo-mcp) | SEC and Nordic filings research, every figure source-cited | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/clarifo-com/clarifo-mcp?style=flat) |
 | [DataSinking](https://github.com/heubme2020/datasinking) | Full-text financial reports from six markets as Markdown | Freemium | ![GitHub stars](https://img.shields.io/github/stars/heubme2020/datasinking?style=flat) |
 | [Maverick MCP](https://github.com/wshobson/maverick-mcp) | AI trading agent with real-time analysis | Free | ![GitHub stars](https://img.shields.io/github/stars/wshobson/maverick-mcp?style=flat) |
 | [MCP Trader](https://github.com/wshobson/mcp-trader) | Trading MCP with backtesting support | Free | ![GitHub stars](https://img.shields.io/github/stars/wshobson/mcp-trader?style=flat) |
