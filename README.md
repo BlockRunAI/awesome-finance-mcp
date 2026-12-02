@@ -65,6 +65,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Tapetide](https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp) | NSE/BSE India quotes, financials, screener, FII/DII flows | Freemium | ![GitHub stars](https://img.shields.io/github/stars/Tapetide-hq/nse-bse-indian-stock-market-data-mcp?style=flat) |
 | [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) | SEC EDGAR insider trades, 8-Ks, 13F/13D-G, XBRL, full-text search | Freemium | ![GitHub stars](https://img.shields.io/github/stars/paperandbeyond23-gif/edgrapi-skills?style=flat) |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | Quant stock screener for 7 markets, public track record | Free | ![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=flat) |
+| [TILLA](https://github.com/TillaCrypto/tilla) | Stocks, crypto, FX, macro, ETF flows on one clock | Freemium | ![GitHub stars](https://img.shields.io/github/stars/TillaCrypto/tilla?style=flat) |
 
 ### Trading Execution
 
