@@ -181,6 +181,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Cue Data MCP](https://github.com/sensedeal/cue-skills) | Cue Data MCP: macro, SEC EDGAR, IPO, sanctions, statutes | Requires API key | ![GitHub stars](https://img.shields.io/github/stars/sensedeal/cue-skills?style=flat) |
 | [Pineify MCP](https://github.com/pineifyapp/pineify-mcp) | Trading-code validation and market intelligence | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/pineifyapp/pineify-mcp?style=flat) |
 | [Signal8 MCP](https://github.com/signal8ai/signal8-mcp) | Small-cap dilution, insider and congress trades, halts | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/signal8ai/signal8-mcp?style=flat) |
+| [TradingAIHub](https://github.com/tradingaihub/tradingaihub) | Directory of verified finance MCP servers and APIs | Free | ![GitHub stars](https://img.shields.io/github/stars/tradingaihub/tradingaihub?style=flat) |
 
 ---
 
