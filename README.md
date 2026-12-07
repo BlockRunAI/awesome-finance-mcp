@@ -241,6 +241,7 @@ Skills are **task-level workflows** built on top of MCP servers or external APIs
 | [Invoice Organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer) | Organize invoices and receipts for tax prep - extract, rename, sort | Claude Code Skill | - |
 | [Surf Crypto Intelligence](https://github.com/BlockRunAI/blockrun-mcp/tree/main/skills/surf) | Crypto social, news, prediction, wallet, and SQL data | Surf + BlockRun | ![GitHub stars](https://img.shields.io/github/stars/BlockRunAI/blockrun-mcp?style=flat) |
 | [Superior Skills](https://github.com/Superior-Trade/superior-skills) | Agent skills for strategy authoring, backtesting, and trading deployment | Superior Trade API | ![GitHub stars](https://img.shields.io/github/stars/Superior-Trade/superior-skills?style=flat) |
+| [Australian Accounting Skills](https://github.com/ryanduguid/australian-accounting-skills) | Australian BAS, close, payroll and tax workflows | Agent skills (SKILL.md); Claude Code and Codex plugins | ![GitHub stars](https://img.shields.io/github/stars/ryanduguid/australian-accounting-skills?style=flat) |
 
 ### Adding a Skill
 
