@@ -202,6 +202,9 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Bitget Agent MCP](https://github.com/Bitget-AI/agent-mcp) | Official Bitget spot & futures trading, 89 operations | Requires API key | ![stars](https://img.shields.io/github/stars/Bitget-AI/agent-mcp?style=flat) | *[@lukeGao0](https://github.com/lukeGao0)* |
 | [Oath Wallet Knowledge](https://github.com/OathWallet/oath-wallet) | Read-only Oath wallet knowledge for AI agents | Free | ![stars](https://img.shields.io/github/stars/OathWallet/oath-wallet?style=flat) | *[@devdasx](https://github.com/devdasx)* |
 | [x402 Preflight](https://github.com/chico10117/basepay-readiness-service) | Preflight checks for x402 endpoints before payment | Freemium | ![stars](https://img.shields.io/github/stars/chico10117/basepay-readiness-service?style=flat) | *[@chico10117](https://github.com/chico10117)* |
+| [TON Omniston AI Guard](https://github.com/xgbtxy/ton-omniston-ai-guard) | Read-only STON.fi DEX pool, Jetton & swap route guardrails for AI agents on TON | Free | ![stars](https://img.shields.io/github/stars/xgbtxy/ton-omniston-ai-guard?style=flat) | *[@xgbtxy](https://github.com/xgbtxy)* |
+| [Solana Perps Funding Guard](https://github.com/xgbtxy/solana-perps-funding-guard) | Read-only Solana perpetuals funding-rate & prediction market guardrails | Free | ![stars](https://img.shields.io/github/stars/xgbtxy/solana-perps-funding-guard?style=flat) | *[@xgbtxy](https://github.com/xgbtxy)* |
+| [Fiber AI Meter](https://github.com/xgbtxy/fiber-ai-meter) | Nervos Fiber HTTP 402 pay-as-you-go AI metering & HTLC receipt verification | Free | ![stars](https://img.shields.io/github/stars/xgbtxy/fiber-ai-meter?style=flat) | *[@xgbtxy](https://github.com/xgbtxy)* |
 
 ### Financial Intelligence
 
