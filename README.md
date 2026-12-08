@@ -150,6 +150,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [open-banking.io](https://github.com/open-banking-io/clients) | Cert-free PSD2/open banking API with MCP | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/open-banking-io/clients?style=flat) |
 | [stipend](https://github.com/stipend-sh/stipend) | Non-custodial USDC wallet with code-enforced limits | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/stipend-sh/stipend?style=flat) |
 | [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce) | Self-hosted gateway exposing APIs as paid MCP tools (x402) | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/devlab-group/agent-commerce?style=flat) |
+| [secuveri MCP](https://github.com/secuveri/claude-plugin) | KYC, age checks and AML screening via remote MCP | Freemium | ![GitHub stars](https://img.shields.io/github/stars/secuveri/claude-plugin?style=flat) |
 
 ---
 
