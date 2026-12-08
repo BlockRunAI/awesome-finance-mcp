@@ -121,6 +121,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Free USDC Transfer MCP](https://github.com/magnetai/mcp-free-usdc-transfer) | Send USDC on Base for free | Free (x402) | ![GitHub stars](https://img.shields.io/github/stars/magnetai/mcp-free-usdc-transfer?style=flat) |
 | [Arcadia Finance MCP](https://github.com/arcadia-finance/mcp-server) | Uniswap & Aerodrome liquidity positions with leverage, rebalancing, yield optimization | Free | ![GitHub stars](https://img.shields.io/github/stars/arcadia-finance/mcp-server?style=flat) |
 | [AutoSwap](https://github.com/fino-oss/autoswap) | Cross-chain swaps in one call with auto-routing and bridging | Free (MIT) | ![GitHub stars](https://img.shields.io/github/stars/fino-oss/autoswap?style=flat) |
+| [OLEG x402 Audit Tools](https://github.com/foredstudio/oleg-x402-tools) | 55 paid Base USDC & 51 free preview tools (`x402.fored.id/mcp`): DEX pool liquidity/slippage, DeFiLlama TVL audit, EVM/Solana gas & priority-fee oracles, ERC-20 & Solana SPL rugcheck, proxy source & security audits | Free previews / $0.02-$0.10 (x402 Base USDC) | ![GitHub stars](https://img.shields.io/github/stars/foredstudio/oleg-x402-tools?style=flat) |
 
 ---
 
