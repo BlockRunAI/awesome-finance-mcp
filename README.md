@@ -66,6 +66,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) | SEC EDGAR insider trades, 8-Ks, 13F/13D-G, XBRL, full-text search | Freemium | ![GitHub stars](https://img.shields.io/github/stars/paperandbeyond23-gif/edgrapi-skills?style=flat) |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | Quant stock screener for 7 markets, public track record | Free | ![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=flat) |
 | [Bijective MCP](https://github.com/BijectiveLabs/bijective/tree/master/crates/mcp) | Read-only market research and strategy evaluation | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/BijectiveLabs/bijective?style=flat) |
+| [WeightedShares SEC MCP](https://github.com/weightedshares/sp500-buybacks-sbc-open-dataset) | Read-only Streamable HTTP MCP (5 tools, no API key) & MIT S&P 500 SEC 10-K dataset auditing buybacks, SBC, RSU tax withholdings, SBC-adjusted FCF, and 13F dilution across 10,400+ U.S. issuers | Free | ![GitHub stars](https://img.shields.io/github/stars/weightedshares/sp500-buybacks-sbc-open-dataset?style=flat) |
 
 ### Trading Execution
 
