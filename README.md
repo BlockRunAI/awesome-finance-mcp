@@ -110,6 +110,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Hive Intelligence](https://github.com/hive-intel/hive-sdk) | Managed crypto intelligence MCP for AI agents | Freemium | ![GitHub stars](https://img.shields.io/github/stars/hive-intel/hive-sdk?style=flat) |
 | [Crypto Liquidations MCP](https://github.com/kukapay/crypto-liquidations-mcp) | Real-time liquidation events | Requires API key | ![GitHub stars](https://img.shields.io/github/stars/kukapay/crypto-liquidations-mcp?style=flat) |
 | [PnL Labs](https://github.com/PnLlabs/pnllabs-mcp) | Solana wallet trust scores, funding forensics, token safety | Pay-per-call (x402) | ![GitHub stars](https://img.shields.io/github/stars/PnLlabs/pnllabs-mcp?style=flat) |
+| [ChainPulse x402](https://github.com/gewenbo01-debug/chainpulse-x402) | Multi-chain EVM gas, calldata & contract scanner | Free (x402) | ![GitHub stars](https://img.shields.io/github/stars/gewenbo01-debug/chainpulse-x402?style=flat) |
 
 ---
 
@@ -150,6 +151,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [open-banking.io](https://github.com/open-banking-io/clients) | Cert-free PSD2/open banking API with MCP | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/open-banking-io/clients?style=flat) |
 | [stipend](https://github.com/stipend-sh/stipend) | Non-custodial USDC wallet with code-enforced limits | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/stipend-sh/stipend?style=flat) |
 | [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce) | Self-hosted gateway exposing APIs as paid MCP tools (x402) | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/devlab-group/agent-commerce?style=flat) |
+| [PayRail Radar](https://github.com/gewenbo01-debug/payrail-radar) | 7-rail SaaS fee comparator & Base USDC verifier | Free (x402) | ![GitHub stars](https://img.shields.io/github/stars/gewenbo01-debug/payrail-radar?style=flat) |
 
 ---
 
