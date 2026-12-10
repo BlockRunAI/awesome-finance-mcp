@@ -132,6 +132,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Candor Finance](https://github.com/candorsystems/candor-finance) | Accounts, spending, budgets, goals, evidence | Requires account | ![GitHub stars](https://img.shields.io/github/stars/candorsystems/candor-finance?style=flat) |
 | [LunchMoney MCP](https://github.com/akutishevsky/lunchmoney-mcp) | Transaction tracking, budgeting | Requires account | ![GitHub stars](https://img.shields.io/github/stars/akutishevsky/lunchmoney-mcp?style=flat) |
 | [Monarch Money MCP](https://github.com/carsol/monarch-mcp-server) | Accounts, budgets, cashflow analysis | Requires account | ![GitHub stars](https://img.shields.io/github/stars/carsol/monarch-mcp-server?style=flat) |
+| [Tetri MCP](https://github.com/tetri-app/agent-plugin) | Multi-currency accounts, budgets, transactions, taxes, and net worth forecasts (OAuth 2.1 remote MCP at `https://api.tetri.app/mcp`) | Freemium | ![GitHub stars](https://img.shields.io/github/stars/tetri-app/agent-plugin?style=social) |
 
 ---
 
