@@ -202,6 +202,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Bitget Agent MCP](https://github.com/Bitget-AI/agent-mcp) | Official Bitget spot & futures trading, 89 operations | Requires API key | ![stars](https://img.shields.io/github/stars/Bitget-AI/agent-mcp?style=flat) | *[@lukeGao0](https://github.com/lukeGao0)* |
 | [Oath Wallet Knowledge](https://github.com/OathWallet/oath-wallet) | Read-only Oath wallet knowledge for AI agents | Free | ![stars](https://img.shields.io/github/stars/OathWallet/oath-wallet?style=flat) | *[@devdasx](https://github.com/devdasx)* |
 | [x402 Preflight](https://github.com/chico10117/basepay-readiness-service) | Preflight checks for x402 endpoints before payment | Freemium | ![stars](https://img.shields.io/github/stars/chico10117/basepay-readiness-service?style=flat) | *[@chico10117](https://github.com/chico10117)* |
+| [Crypto Swap No KYC](https://github.com/zcashswap/crypto-swap-no-kyc-mcp) | No KYC swaps of 600+ coins and tokens on 69 networks | Free | ![stars](https://img.shields.io/github/stars/zcashswap/crypto-swap-no-kyc-mcp?style=flat) | *[@zcashswap](https://github.com/zcashswap)* |
 
 ### Financial Intelligence
 
