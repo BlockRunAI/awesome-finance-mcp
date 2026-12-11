@@ -141,6 +141,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 |------|-------------|---------|-------|
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | Local x402 payments under an owner-set spending policy | Requires wallet | ![GitHub stars](https://img.shields.io/github/stars/nuanu-ai/agent-payment-node?style=flat) |
 | [Stripe MCP](https://github.com/stripe/ai) | Payment processing, subscriptions | Requires API key | ![GitHub stars](https://img.shields.io/github/stars/stripe/ai?style=flat) |
+| [LLCformation.cc MCP](https://llcformation.cc/open-dataset) | Primary-source 2027 50-state US LLC/C-Corp fees, delayed effective dates, and formation/mailbox totals (`https://llcformation.cc/api/mcp`) | Free (no key) | N/A (remote) |
 | [Qonto MCP](https://github.com/qonto/qonto-mcp-server) | Business banking, transactions, invoicing | Requires API key | ![GitHub stars](https://img.shields.io/github/stars/qonto/qonto-mcp-server?style=flat) |
 | [Ramp MCP](https://github.com/ramp-public/ramp_mcp) | Spend analytics via LLMs | Requires credentials | ![GitHub stars](https://img.shields.io/github/stars/ramp-public/ramp_mcp?style=flat) |
 | [Fewsats MCP](https://github.com/Fewsats/fewsats-mcp) | Bitcoin purchases for AI agents | Freemium | ![GitHub stars](https://img.shields.io/github/stars/Fewsats/fewsats-mcp?style=flat) |
