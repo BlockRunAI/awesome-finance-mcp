@@ -223,6 +223,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | Name | Description | Pricing | Stars | Contributor |
 |------|-------------|---------|-------|-------------|
 | [OptionsAhoy MCP](https://github.com/AlvisoOculus/optionsahoy-mcp) | Equity compensation tax optimizer: ISO, NSO, RSU, QSBS | Free | ![stars](https://img.shields.io/github/stars/AlvisoOculus/optionsahoy-mcp?style=flat) | *[@AlvisoOculus](https://github.com/AlvisoOculus)* |
+| [Budget Terminal](https://github.com/Wong-Zhen-Yi/Budget-Terminal) | Local-first desktop terminal for market research, portfolios and personal finance, with local MCP tools for agents | Free | ![stars](https://img.shields.io/github/stars/Wong-Zhen-Yi/Budget-Terminal?style=flat) | *[@Wong-Zhen-Yi](https://github.com/Wong-Zhen-Yi)* |
 
 ---
 
