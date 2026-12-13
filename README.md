@@ -66,6 +66,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Edgrapi](https://github.com/paperandbeyond23-gif/edgrapi-skills) | SEC EDGAR insider trades, 8-Ks, 13F/13D-G, XBRL, full-text search | Freemium | ![GitHub stars](https://img.shields.io/github/stars/paperandbeyond23-gif/edgrapi-skills?style=flat) |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | Quant stock screener for 7 markets, public track record | Free | ![GitHub stars](https://img.shields.io/github/stars/ZhuLinsen/alphasift?style=flat) |
 | [Bijective MCP](https://github.com/BijectiveLabs/bijective/tree/master/crates/mcp) | Read-only market research and strategy evaluation | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/BijectiveLabs/bijective?style=flat) |
+| [Quantus Cloud](https://github.com/STOA-company/quantus-plugins) | Korean & US stock backtesting, factor data, and order cards | Freemium | ![GitHub stars](https://img.shields.io/github/stars/STOA-company/quantus-plugins?style=flat) |
 
 ### Trading Execution
 
