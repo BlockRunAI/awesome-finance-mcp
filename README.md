@@ -217,6 +217,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Kandle](https://github.com/Kernel-Hunter/kandle) | Crypto, stock and forex charts agents can read and draw on | Free | ![stars](https://img.shields.io/github/stars/Kernel-Hunter/kandle?style=flat) | *[@Kernel-Hunter](https://github.com/Kernel-Hunter)* |
 | [Option Desk](https://github.com/Iman/agent-driven-options-desk-and-skills) | Option Greeks, dealer positioning, strategy payoffs | Free | ![stars](https://img.shields.io/github/stars/Iman/agent-driven-options-desk-and-skills?style=flat) | *[@Iman](https://github.com/Iman)* |
 | [Risk Desk](https://github.com/Iman/agent-driven-risk-desk-and-skills) | VaR, Expected Shortfall, stress tests, SA-CCR, FRTB | Free | ![stars](https://img.shields.io/github/stars/Iman/agent-driven-risk-desk-and-skills?style=flat) | *[@Iman](https://github.com/Iman)* |
+| [Ultrathink Agent Decision Desk](https://github.com/ijgc1020/ultrathink-api-gateway) | 41 remote MCP tools & 6 dual-chain x402 APIs: SEC XBRL + Form 4 insider clusters, Polymarket CLOB 5-size slippage + Kalshi arb, Solana/Base rug shield, EU KYB | Free sandbox + x402 (Base/Solana USDC) | ![stars](https://img.shields.io/github/stars/ijgc1020/ultrathink-api-gateway?style=flat) | *[@ijgc1020](https://github.com/ijgc1020)* |
 
 ### Personal Finance
 
@@ -241,6 +242,7 @@ Skills are **task-level workflows** built on top of MCP servers or external APIs
 | [Invoice Organizer](https://github.com/ComposioHQ/awesome-claude-skills/tree/master/invoice-organizer) | Organize invoices and receipts for tax prep - extract, rename, sort | Claude Code Skill | - |
 | [Surf Crypto Intelligence](https://github.com/BlockRunAI/blockrun-mcp/tree/main/skills/surf) | Crypto social, news, prediction, wallet, and SQL data | Surf + BlockRun | ![GitHub stars](https://img.shields.io/github/stars/BlockRunAI/blockrun-mcp?style=flat) |
 | [Superior Skills](https://github.com/Superior-Trade/superior-skills) | Agent skills for strategy authoring, backtesting, and trading deployment | Superior Trade API | ![GitHub stars](https://img.shields.io/github/stars/Superior-Trade/superior-skills?style=flat) |
+| [Ultrathink Decision Desk Skills](https://github.com/ijgc1020/ultrathink-api-gateway/tree/main/skills) | 5 installable `skills.sh` workflows: SEC XBRL + Form 4 DD, Polymarket CLOB + Kalshi arb, Solana/Base rug shield, EU KYB (`npx skills add ijgc1020/ultrathink-api-gateway`) | Ultrathink MCP + x402 (Free sandbox) | ![GitHub stars](https://img.shields.io/github/stars/ijgc1020/ultrathink-api-gateway?style=flat) |
 
 ### Adding a Skill
 
