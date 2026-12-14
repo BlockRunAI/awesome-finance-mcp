@@ -18,6 +18,18 @@ awesome-finance-mcp/
 └── assets/             # Images and logos
 ```
 
+## What Gets Accepted
+
+Read the Requirements in [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR; most submissions are closed for one of these reasons:
+
+- The link is not the MCP server's own source code (docs, a marketing site, client config, or a wrapper around a hosted service)
+- The project is brand new with no real-world adoption yet
+- The row does not describe what the linked repository does
+- The project is out of scope for finance, or is a no-KYC swap, gift-card reseller or pump bot, or pushes affiliate links
+- One PR adds several new projects from the same account
+
+Add one project per PR, change only its row in `README.md`, and leave other entries untouched.
+
 ## Adding a New MCP Server
 
 ### Entry Format

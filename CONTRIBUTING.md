@@ -8,10 +8,19 @@ Thank you for your interest in contributing to this list! This document provides
 
 Your MCP server must:
 
-1. **Be finance-related** - Trading, payments, banking, crypto, DeFi, personal finance, or financial data
-2. **Have a working GitHub repository** - With clear documentation on how to install and use it
+1. **Be finance-related** - Trading, payments, banking, crypto, DeFi, personal finance, or financial data. General-purpose tools (web search, URL extraction, company formation, startup credits) are out of scope even if they can be paid for with crypto.
+2. **Link to the server's own source code** - The GitHub link must be the repository that contains the MCP server itself, with clear documentation on how to install and run it. A repository that only holds docs, a marketing site, client config or a Docker wrapper around a hosted service does not qualify, and neither does a listing with no repository.
 3. **Be an actual MCP server** - Following the [Model Context Protocol specification](https://modelcontextprotocol.io/)
 4. **Be functional** - We may test submissions before merging
+5. **Have some real-world adoption** - Other people already use it: stars, forks and issues from real users, package downloads, or the official server of an established product. Brand-new projects are usually closed as "still early"; you are welcome to open a new PR once yours has traction.
+6. **Match its listing** - The name and description in your row must describe what the linked repository actually does.
+
+Submissions we decline regardless of adoption:
+
+- No-KYC swap or exchange services, gift-card or prepaid-card resellers, and pump or sniper bots
+- Projects whose tools or docs push affiliate, referral or revenue-share links
+- Several new projects from one account in a single PR, or a batch of near-identical servers; submit your most established project on its own
+- A resubmission of a closed PR without a change that addresses the reason it was closed
 
 ### How to Submit
 
@@ -52,7 +61,9 @@ Your MCP server must:
 - Add MCPs that are abandonware or broken
 - Submit duplicate entries
 - Add promotional language
+- Include tracking parameters, referral codes or affiliate links in your row
 - Include personal API keys or credentials in examples
+- Edit other entries or files in the same PR
 
 ### Creating a New Category
 
