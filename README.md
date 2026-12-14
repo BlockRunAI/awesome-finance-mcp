@@ -90,6 +90,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [AgentServices](https://github.com/vbkotecha/aiservices-api) | 54-service x402-paid crypto/market data API with 37 MCP tools | x402 ($0.01/call) | ![GitHub stars](https://img.shields.io/github/stars/vbkotecha/aiservices-api?style=flat) |
 | [CoinRebate MCP](https://github.com/skheman2026-sketch/coinrebate-mcp-server) | Live fees & rebate comparison across 6 exchanges, country-aware compliance filtering | Free | ![GitHub stars](https://img.shields.io/github/stars/skheman2026-sketch/coinrebate-mcp-server?style=flat) |
 | [Munchausen Lab](https://github.com/MunchausenGrup/mcp-crypto-analytics) | Crypto prices, quotes, token rug-pull safety scores, research | Free (x402) | ![GitHub stars](https://img.shields.io/github/stars/MunchausenGrup/mcp-crypto-analytics?style=flat) |
+| [Hydromancer MCP](https://github.com/joshavenue/Hydromancer-MCP) | Read-only Hyperliquid market data, L2/L4 order books, wallet positions, liquidations, and historical Reservoir data ([hydromancer.xyz](https://hydromancer.xyz/hyperliquid-liquidations)) | Freemium | ![GitHub stars](https://img.shields.io/github/stars/joshavenue/Hydromancer-MCP) |
 
 ### Crypto Trading Execution
 
