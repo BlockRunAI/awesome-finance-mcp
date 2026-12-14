@@ -90,6 +90,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [AgentServices](https://github.com/vbkotecha/aiservices-api) | 54-service x402-paid crypto/market data API with 37 MCP tools | x402 ($0.01/call) | ![GitHub stars](https://img.shields.io/github/stars/vbkotecha/aiservices-api?style=flat) |
 | [CoinRebate MCP](https://github.com/skheman2026-sketch/coinrebate-mcp-server) | Live fees & rebate comparison across 6 exchanges, country-aware compliance filtering | Free | ![GitHub stars](https://img.shields.io/github/stars/skheman2026-sketch/coinrebate-mcp-server?style=flat) |
 | [Munchausen Lab](https://github.com/MunchausenGrup/mcp-crypto-analytics) | Crypto prices, quotes, token rug-pull safety scores, research | Free (x402) | ![GitHub stars](https://img.shields.io/github/stars/MunchausenGrup/mcp-crypto-analytics?style=flat) |
+| [Dioptra](https://github.com/dioptraxrpl/dioptra-agent-kit) | Check before your agent sends: XRPL token and payment risk information | From $0.005 per call (x402); free daily sample | ![GitHub stars](https://img.shields.io/github/stars/dioptraxrpl/dioptra-agent-kit?style=flat) |
 
 ### Crypto Trading Execution
 
