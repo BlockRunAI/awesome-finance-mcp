@@ -83,6 +83,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 
 | Name | Description | Pricing | Stars |
 |------|-------------|---------|-------|
+| [RadarBG Data APIs MCP](https://github.com/Radarbg/radar-mcp-server) | 1,100+ pay-per-call APIs for crypto & Polymarket odds, Solana RugCheck, on-chain whale/risk dossiers, KYB/sanctions, FDA recalls — native x402 USDC + MCP | x402 ($0.001–$0.10/call), $5 pass | ![GitHub stars](https://img.shields.io/github/stars/Radarbg/radar-mcp-server?style=flat) |
 | [DexPaprika MCP](https://github.com/coinpaprika/dexpaprika-mcp) | DEX analytics across 20+ blockchains | Free | ![GitHub stars](https://img.shields.io/github/stars/coinpaprika/dexpaprika-mcp?style=flat) |
 | [CCXT MCP](https://github.com/Nayshins/mcp-server-ccxt) | Data from 20+ exchanges via CCXT | Free | ![GitHub stars](https://img.shields.io/github/stars/Nayshins/mcp-server-ccxt?style=flat) |
 | [Crypto Indicators MCP](https://github.com/kukapay/crypto-indicators-mcp) | Technical analysis indicators | Free | ![GitHub stars](https://img.shields.io/github/stars/kukapay/crypto-indicators-mcp?style=flat) |
