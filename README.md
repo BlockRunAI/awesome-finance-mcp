@@ -244,7 +244,7 @@ Skills are **task-level workflows** built on top of MCP servers or external APIs
 | [Surf Crypto Intelligence](https://github.com/BlockRunAI/blockrun-mcp/tree/main/skills/surf) | Crypto social, news, prediction, wallet, and SQL data | Surf + BlockRun | ![GitHub stars](https://img.shields.io/github/stars/BlockRunAI/blockrun-mcp?style=flat) |
 | [Superior Skills](https://github.com/Superior-Trade/superior-skills) | Agent skills for strategy authoring, backtesting, and trading deployment | Superior Trade API | ![GitHub stars](https://img.shields.io/github/stars/Superior-Trade/superior-skills?style=flat) |
 | [Australian Accounting Skills](https://github.com/ryanduguid/australian-accounting-skills) | Australian BAS, close, payroll and tax workflows | Agent skills (SKILL.md); Claude Code and Codex plugins | ![GitHub stars](https://img.shields.io/github/stars/ryanduguid/australian-accounting-skills?style=flat) |
-
+| [Valid8 Check Before Paying](https://github.com/TyFuGotchu/valid8-skill) | Check a Base ERC-8004 agent before paying via x402 | Valid8 MCP (https://quicksilveralgo.com/mcp) + `npx valid8-check` | ![GitHub stars](https://img.shields.io/github/stars/TyFuGotchu/valid8-skill?style=flat) |
 ### Adding a Skill
 
 A skill entry must include:
