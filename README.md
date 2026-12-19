@@ -219,6 +219,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Kandle](https://github.com/Kernel-Hunter/kandle) | Crypto, stock and forex charts agents can read and draw on | Free | ![stars](https://img.shields.io/github/stars/Kernel-Hunter/kandle?style=flat) | *[@Kernel-Hunter](https://github.com/Kernel-Hunter)* |
 | [Option Desk](https://github.com/Iman/agent-driven-options-desk-and-skills) | Option Greeks, dealer positioning, strategy payoffs | Free | ![stars](https://img.shields.io/github/stars/Iman/agent-driven-options-desk-and-skills?style=flat) | *[@Iman](https://github.com/Iman)* |
 | [Risk Desk](https://github.com/Iman/agent-driven-risk-desk-and-skills) | VaR, Expected Shortfall, stress tests, SA-CCR, FRTB | Free | ![stars](https://img.shields.io/github/stars/Iman/agent-driven-risk-desk-and-skills?style=flat) | *[@Iman](https://github.com/Iman)* |
+| [Signal Brief](https://github.com/ChengTang1205/signal-brief) | Chinese and English market news, timelines and quotes | Free | ![stars](https://img.shields.io/github/stars/ChengTang1205/signal-brief?style=flat) | *[@ChengTang1205](https://github.com/ChengTang1205)* |
 
 ### Personal Finance
 
