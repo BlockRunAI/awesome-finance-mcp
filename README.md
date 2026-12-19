@@ -204,6 +204,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Bitget Agent MCP](https://github.com/Bitget-AI/agent-mcp) | Official Bitget spot & futures trading, 89 operations | Requires API key | ![stars](https://img.shields.io/github/stars/Bitget-AI/agent-mcp?style=flat) | *[@lukeGao0](https://github.com/lukeGao0)* |
 | [Oath Wallet Knowledge](https://github.com/OathWallet/oath-wallet) | Read-only Oath wallet knowledge for AI agents | Free | ![stars](https://img.shields.io/github/stars/OathWallet/oath-wallet?style=flat) | *[@devdasx](https://github.com/devdasx)* |
 | [x402 Preflight](https://github.com/chico10117/basepay-readiness-service) | Preflight checks for x402 endpoints before payment | Freemium | ![stars](https://img.shields.io/github/stars/chico10117/basepay-readiness-service?style=flat) | *[@chico10117](https://github.com/chico10117)* |
+| [TxGuard](https://github.com/idioma/txguard) | Pre-sign EVM tx & EIP-712 signature firewall, honeypot/tax simulation (6 EVM + Solana), 7 MCP tools, 14/14 benchmark (146ms median) | Free verdicts; 0.01–0.03 USDC x402 | ![GitHub stars](https://img.shields.io/github/stars/idioma/txguard?style=flat) |
 
 ### Financial Intelligence
 
