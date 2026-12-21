@@ -73,6 +73,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 |------|-------------|---------|-------|
 | [Alpaca MCP](https://github.com/alpacahq/alpaca-mcp-server) | Commission-free stock/ETF/options trading | Free | ![GitHub stars](https://img.shields.io/github/stars/alpacahq/alpaca-mcp-server?style=flat) |
 | [MetaTrader 5 MCP](https://github.com/ariadng/metatrader-mcp-server) | Trade via MetaTrader 5 platform | Free (requires MT5) | ![GitHub stars](https://img.shields.io/github/stars/ariadng/metatrader-mcp-server?style=flat) |
+| [Tickwire MetaTrader MCP](https://github.com/Desmath3/metatrader-mcp) | Hosted MT4/MT5 MCP with guarded trading tools | Freemium | ![GitHub stars](https://img.shields.io/github/stars/Desmath3/metatrader-mcp?style=flat) |
 | [Paper MCP](https://github.com/paperinvest/mcp-server) | Paper trading - practice without real money | Free | ![GitHub stars](https://img.shields.io/github/stars/paperinvest/mcp-server?style=flat) |
 
 ---
