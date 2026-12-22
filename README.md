@@ -184,6 +184,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Pineify MCP](https://github.com/pineifyapp/pineify-mcp) | Trading-code validation and market intelligence | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/pineifyapp/pineify-mcp?style=flat) |
 | [Signal8 MCP](https://github.com/signal8ai/signal8-mcp) | Small-cap dilution, insider and congress trades, halts | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/signal8ai/signal8-mcp?style=flat) |
 | [Australian Accounting MCP](https://github.com/ryanduguid/australian-accounting) | Australian tax and payroll calculators, local MCP server | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/ryanduguid/australian-accounting?style=flat) |
+| [Research Studio](https://github.com/AlphaMao1/research-studio) | Local-first fundamental equity research workbench with loopback MCP (11 tools), 38-digit Decimal valuation compiler, and PR-style Sandbox Model Diffs | Free (MIT) | ![GitHub stars](https://img.shields.io/github/stars/AlphaMao1/research-studio?style=flat) |
 
 ---
 
