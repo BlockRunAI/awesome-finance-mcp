@@ -123,6 +123,8 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [AutoSwap](https://github.com/fino-oss/autoswap) | Cross-chain swaps in one call with auto-routing and bridging | Free (MIT) | ![GitHub stars](https://img.shields.io/github/stars/fino-oss/autoswap?style=flat) |
 | [SODAX MCP](https://github.com/gosodax/sodax-mcp) | Stats and docs to build with SODAX across 20+ networks | Free | ![GitHub stars](https://img.shields.io/github/stars/gosodax/sodax-mcp?style=flat) |
 
+| [AgentFlow (Ink L2)](https://github.com/abujahaleth/agentflow-ink) | ERC-7579 modular smart accounts, SmartSessions, SpendingLimitHook, tiered DeFi execution & Remote MCP on Ink Mainnet (57073) | Free (MIT) | ![GitHub stars](https://img.shields.io/github/stars/abujahaleth/agentflow-ink?style=flat) |
+
 ---
 
 ## Personal Finance
