@@ -153,6 +153,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Agent Commerce Gateway](https://github.com/devlab-group/agent-commerce) | Self-hosted gateway exposing APIs as paid MCP tools (x402) | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/devlab-group/agent-commerce?style=flat) |
 
 ---
+| [WareRushAI MCP](https://github.com/gastom1987-prog/WareRushAI-Public) | Automated EU VAT invoicing, multi-currency margin reconciliation & 0% GMV commerce billing (`com.warerushai/warerushai`) | OAuth 2.1 / Freemium | ![GitHub stars](https://img.shields.io/github/stars/gastom1987-prog/WareRushAI-Public?style=flat) |
 
 ## Blockchain & Web3
 
