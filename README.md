@@ -186,6 +186,7 @@ A curated list of **MCP servers** and **AI skills** for finance, trading, and cr
 | [Australian Accounting MCP](https://github.com/ryanduguid/australian-accounting) | Australian tax and payroll calculators, local MCP server | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/ryanduguid/australian-accounting?style=flat) |
 
 ---
+| [Xanguard MCP](https://github.com/xanguard-tech/xanguard-mcp-server) | Sub-second Twitter/X market stream & live latency telemetry | Paid API key | ![GitHub stars](https://img.shields.io/github/stars/xanguard-tech/xanguard-mcp-server?style=flat) |
 
 ## Community Contributions
 
